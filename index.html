@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sliq AI - Instant PDF Study Notes</title>
+    <!-- This links your HTML to your styling sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="logo">SLIQ AI</div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION / LANDING PAGE -->
+    <header class="hero">
+        <h1>Drop Your PDF. <br><span class="highlight">Get Elite Study Notes.</span></h1>
+        <p>Stop wasting hours summarizing textbooks. Let Sliq break down your materials and text the breakdown straight to your WhatsApp in minutes.</p>
+    </header>
+
+    <!-- 3. THE LIVE ENGINE PORTAL (The Upload Box) -->
+    <section class="upload-section">
+        <div class="upload-card">
+            <h2>Start Learning Instantly</h2>
+            <p>Fill in your details and drop your lecture slides or textbook chapters below.</p>
+            
+            <form id="uploadForm">
+                <div class="input-group">
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="whatsappNumber">WhatsApp Number</label>
+                    <input type="tel" id="whatsappNumber" placeholder="e.g. +260977xxxxxx" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="pdfFile">Upload PDF Material</label>
+                    <input type="file" id="pdfFile" accept=".pdf" required>
+                </div>
+
+                <button type="submit" id="submitBtn">Generate AI Notes</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 4. FOOTER & POLICIES -->
+    <footer class="footer">
+        <p>&copy; 2026 Sliq AI. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </footer>
+
+    <!-- This links your HTML to your JavaScript brain file -->
+    <script src="app.js"></script>
+</body>
+</html>
